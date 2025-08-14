@@ -6,7 +6,7 @@ def average_score(data):
         dpt = temp['department']
         sre = temp['score']
 
-        if dpt not in dpt_sre
+        if dpt not in dpt_sre:
            dpt_sre[dpt] = 0
            dpt_cnt[dpt]=  0
 
